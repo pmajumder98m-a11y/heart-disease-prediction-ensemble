@@ -4,7 +4,9 @@ Heart disease risk prediction from 13 clinical attributes using **random forest 
 
 > Research prototype for decision support. **Not a medical device.**
 
-![High-risk result](screenshots/result_high_risk.png)
+<p align="center">
+  <img src="screenshots/result_high_risk.png" alt="High-risk prediction result" width="850">
+</p>
 
 ## Highlights
 
@@ -84,9 +86,17 @@ python app.py                   # open http://127.0.0.1:5000
 
 ## Screenshots
 
-| Entry form | High risk | Low risk |
-|---|---|---|
-| ![form](screenshots/form.png) | ![high](screenshots/result_high_risk.png) | ![low](screenshots/result_low_risk.png) |
+**1. Patient data entry form.** Enter the 13 clinical values; the browser checks that every field is filled.
+
+<img src="screenshots/form.png" alt="Patient data entry form" width="800">
+
+**2. High-risk result.** The average of the three model probabilities (0.8524) is above the 0.64 threshold, so the verdict is "YES - High Risk of Heart Disease".
+
+<img src="screenshots/result_high_risk.png" alt="High-risk prediction result" width="800">
+
+**3. Low-risk result.** The average probability (0.0654) is below the threshold, so the verdict is "NO - Low Risk of Heart Disease".
+
+<img src="screenshots/result_low_risk.png" alt="Low-risk prediction result" width="800">
 
 ## Data
 
